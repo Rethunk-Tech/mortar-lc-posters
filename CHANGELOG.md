@@ -10,7 +10,7 @@
 - Destroyed materials are dropped from the poster list before each reload and shuffle.
 - Dependabot's NuGet update checks no longer fail trying to reach Thunderstore. Dependabot also looks for NuGet updates in the right folder.
 
-## 0.1.0
+## [0.1.0] - 2026-10-30
 
 - First release. Pictures from packs' `mortar/posters`, `mortar/tips` and `mortar/paintings` folders (LethalPosters and LethalPaintings folders still read) on the ship's posters, tips board and paintings,
   the same for everyone. A pack missing a folder still loads, each painting shows its own picture, and saved paintings
